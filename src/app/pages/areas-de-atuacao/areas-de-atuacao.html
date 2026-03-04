@@ -1,0 +1,42 @@
+<app-page-header
+  eyebrow="Especialidades"
+  title="Áreas de atuação"
+  description="Selecionamos abaixo as principais frentes de atuação do escritório com os serviços jurídicos mais demandados por nossos clientes."
+></app-page-header>
+
+<app-container className="areas-layout">
+  <nav class="areas-nav" aria-label="Navegação por área">
+    <ul>
+      @for (area of areas; track area.id) {
+        <li>
+          <a [attr.href]="'#' + area.id">{{ area.title }}</a>
+        </li>
+      }
+    </ul>
+  </nav>
+
+  <div class="areas-content">
+    @for (area of areas; track area.id) {
+      <section class="area-card" [id]="area.id">
+        <div class="area-image">
+          <img [src]="area.imageUrl" [alt]="area.title" />
+        </div>
+        <div class="area-header">
+          <h2>{{ area.title }}</h2>
+          <hr class="gold-subline compact" />
+          <p>{{ area.description }}</p>
+        </div>
+
+        <div class="topics-grid">
+          @for (topic of area.topics; track topic.title) {
+            <article class="topic-card">
+              <h3>{{ topic.title }}</h3>
+              <hr class="gold-subline compact" />
+              <p>{{ topic.description }}</p>
+            </article>
+          }
+        </div>
+      </section>
+    }
+  </div>
+</app-container>

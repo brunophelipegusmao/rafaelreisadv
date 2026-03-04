@@ -1,0 +1,131 @@
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.contact-info h2 {
+  margin: 0;
+  color: var(--color-primary-strong);
+}
+
+.contact-info > p,
+.contact-info div > p {
+  color: var(--color-foreground-muted);
+}
+
+.contact-cards {
+  margin-top: 1rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.schedule-card {
+  margin-top: 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  background: var(--color-surface-alt);
+  padding: 1rem;
+}
+
+.schedule-card h3 {
+  margin: 0 0 0.7rem;
+  color: var(--color-primary-soft);
+}
+
+.schedule-card ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.schedule-card li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--color-foreground-muted);
+}
+
+.form-card {
+  border: 1px solid var(--color-border);
+  border-radius: 22px;
+  background: var(--color-surface-alt);
+  padding: 1.3rem;
+}
+
+.form-card h3 {
+  margin: 0;
+  color: var(--color-primary-strong);
+}
+
+.form-card > p {
+  margin-top: 0.5rem;
+  color: var(--color-muted);
+}
+
+.contact-form {
+  margin-top: 1rem;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background: var(--color-background);
+  color: var(--color-foreground);
+  padding: 0.65rem 0.75rem;
+  font: inherit;
+}
+
+.two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.contact-form button {
+  width: 100%;
+  border: none;
+  border-radius: 999px;
+  background: var(--color-cta-bg);
+  color: var(--color-cta-text);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 700;
+  padding: 0.85rem 1rem;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: var(--color-cta-bg-hover);
+}
+
+.required {
+  margin: 0;
+  text-align: center;
+  color: var(--color-muted);
+  font-size: 0.78rem;
+}
+
+@media (max-width: 960px) {
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .two-columns {
+    grid-template-columns: 1fr;
+  }
+}

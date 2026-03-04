@@ -1,0 +1,161 @@
+/* Estilos para tablets (largura máxima de 1024px) */
+@media (max-width: 1024px) {
+    .main-section,
+    .s-section {
+      flex-direction: column;
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+  
+    .c-figure,
+    .areas {
+      width: 100%;
+    }
+  
+    .rafa {
+      width: 100%;
+      height: auto;
+    }
+  
+    .r-section,
+    .l-section {
+      flex-direction: column;
+      height: auto;
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+  
+    .direita {
+      margin-left: 0;
+    }
+  
+    .text-section {
+      margin-left: 2rem;
+      margin-right: 2rem;
+    }
+  
+    .c-divisor {
+      width: 100%;
+      margin-left: 0;
+    }
+  
+    footer {
+      padding: 1rem;
+    }
+  
+    .f-desc {
+      margin: 1rem;
+    }
+  }
+  
+  /* Estilos para smartphones (largura máxima de 768px) */
+  @media (max-width: 768px) {
+    .main-section,
+    .s-section {
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+  
+    .r-section,
+    .l-section {
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+  
+    .text-section {
+      margin-left: 1rem;
+      margin-right: 1rem;
+    }
+  
+    .linha,
+    .sub_linha {
+      height: 2px;
+    }
+  
+    .t-destaque {
+      padding: 1rem;
+    }
+  
+    .divisor {
+      flex-direction: column;
+    }
+  
+    .p_ajuste {
+      margin: 1rem;
+    }
+  
+    .lt-consumo {
+      margin: 1rem;
+    }
+  
+    .lt-ln-consumo {
+      padding: 1rem;
+      height: auto;
+    }
+  
+    footer {
+      padding: 0.5rem;
+    }
+  
+    .f-desc {
+      margin: 0.5rem;
+      height: auto;
+    }
+  
+    .bmdev {
+      font-size: 8px;
+    }
+  
+    .tel {
+      margin-left: 10px;
+    }
+  }
+  
+  /* Estilos para smartphones muito pequenos (largura máxima de 480px) */
+  @media (max-width: 480px) {
+    .main-section,
+    .s-section,
+    .r-section,
+    .l-section {
+      padding-left: 0.5rem;
+      padding-right: 0.5rem;
+    }
+  
+    .text-section {
+      margin-left: 0.5rem;
+      margin-right: 0.5rem;
+    }
+  
+    .c-divisor {
+      margin-left: 0;
+    }
+  
+    .p_ajuste {
+      margin: 0.5rem;
+    }
+  
+    .lt-consumo {
+      margin: 0.5rem;
+    }
+  
+    .lt-ln-consumo {
+      padding: 0.5rem;
+    }
+  
+    footer {
+      padding: 0.2rem;
+    }
+  
+    .f-desc {
+      margin: 0.2rem;
+    }
+  
+    .bmdev {
+      font-size: 6px;
+    }
+  
+    .tel {
+      margin-left: 5px;
+    }
+  }
+  

@@ -1,0 +1,21 @@
+.contact-card {
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  background: var(--color-surface-alt);
+  padding: 1rem;
+}
+
+.label {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-primary-strong);
+}
+
+.value {
+  margin-top: 0.45rem;
+  display: block;
+  color: var(--color-primary-soft);
+}

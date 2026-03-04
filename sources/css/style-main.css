@@ -1,0 +1,210 @@
+.c-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--bg-color);
+    padding-top: 4.375rem;
+    /* padding-left: 4.375rem;
+    padding-right: 4.375rem; */
+    /* margin-left: 5rem;
+    margin-right: 5rem; */
+    width: 100%;
+}
+
+.areas{
+    width: 50%;
+}
+
+
+.titles{
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.r-section{
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;  
+    
+    height: 40.98894154818325vh;
+    width: 100%;
+    background-color: var(--bg-color);
+    margin-top: 1.5rem;
+    padding-left: 5rem;
+    padding-right: 5rem;
+
+    
+    background-size: contain;
+    background-position: left;
+    background-repeat: no-repeat;
+
+ 
+}
+
+.bg-imobiliario{
+    background-image: linear-gradient(to left, var(--bg-section)  48%,  transparent), url(/sources/images/bg-imobiliario.png);
+    background-attachment: fixed;
+    background-size: cover;
+   
+}
+
+.direita{
+    margin-left: 105px;
+    text-align:  justify;
+    padding: 2px;
+}
+
+.linha{
+    margin-bottom: 15px;
+    border: none;
+    height: 3px;
+    background: rgb(255,255,255);
+    background: linear-gradient(90deg, rgba(255,255,255,0) 19%, rgba(182,129,23,1) 52%, rgba(255,255,255,0) 91%);
+    z-index: 9;
+}
+
+.sub_linha{
+    margin-bottom: 15px;
+    border: none;
+    height: 3px;
+    background: rgb(182,129,23);
+    background: linear-gradient(90deg, rgba(182,129,23,1) 10%, rgba(255,255,255,0) 34%);
+}
+
+.l-section{
+    display: flex;
+    align-items: center;   
+    
+    height: 40.98894154818325vh;
+    width: 100%;
+    background-image: linear-gradient(to left, var(--bg-section)  48%,  transparent),;
+
+    padding-left: 5rem;
+    padding-right: 5rem;
+
+    margin-right: 2rem;
+    background-size: contain;
+    background-position: right;
+    background-repeat: no-repeat;
+}
+
+.bg-condominial{
+    background-image: linear-gradient(to right, var(--bg-section)   58%,  transparent), url(/sources/images/bg-condominial.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+.bg-trabalho{
+    background-image: linear-gradient(to left, var(--bg-section)   80%,  transparent), url(/sources/images/bg-trabalho.jpg);
+    background-attachment: fixed ;
+    background-size: cover;
+    
+}
+
+.bg-consumo{
+    background-image: linear-gradient(to right, var(--bg-section)   58%,  transparent), url(/sources/images/bg-consumidor.png);
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+.alu_shop{
+    background-image: linear-gradient(to left, var(--bg-section)   48%,  transparent), url(/sources/images/bg-shopcenter.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+.text-section{
+    text-align: justify;
+    width: 90%;
+    margin-top: 4.5vh;
+    margin-bottom: 3vh;
+    margin-left: 5rem;
+    margin-right: 5rem;
+}
+
+.c-title{
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.t-destaque{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    width: 100%;
+    background: rgb(255,255,255);
+    background: linear-gradient(90deg, rgba(255,255,255,0) 15%, rgba(182,129,23,1) 50%, rgba(255,255,255,0) 85%);
+
+
+}
+
+.divisor{
+    display: flex;
+    flex-direction: row;
+}
+
+.c-divisor{
+    width: 50%;
+    margin-left: 1.4rem;
+}
+
+.destaque{
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+h5{
+    font-size: 16px;
+}
+
+h6{
+    font-size: 13px;
+}
+
+.p_ajuste{
+    margin: 1.4rem;
+}
+
+.p-ajuste-lgpd{
+    margin-left: 1.4em;
+}
+
+.lt-consumo{
+    list-style: none;
+    margin: 2.3rem;
+   
+}
+
+.lt-ln-consumo{
+    padding: 1.7rem;
+    height: 2.3rem;
+}
+
+.destaque-2{
+    font-weight: 600;
+}
+
+footer{
+   height: auto;
+   display: flex;
+   flex-direction: column;
+   background-color: rgb(228, 228, 228);
+   align-items: center;
+   text-align: center;
+}
+
+.f-desc{
+    padding: 1rem;
+    margin: 2.3rem;
+    height: 16rem;
+}
+
+.bmdev{
+    font-size: 10px;
+}
+
+
+.tel{
+    margin-left: 20px;
+  }

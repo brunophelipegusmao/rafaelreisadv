@@ -1,0 +1,30 @@
+<section class="hero">
+  <div class="hero-inner container-like">
+    <div class="hero-left">
+      <span class="hero-title">{{ title() }}</span>
+      <h1>{{ subtitle() }}</h1>
+      <hr class="gold-line compact" />
+      <p class="hero-description">{{ description() }}</p>
+
+      <div class="hero-actions">
+        <a [routerLink]="primaryCtaHref()" class="cta cta-primary">{{ primaryCtaText() }}</a>
+        <a [routerLink]="secondaryCtaHref()" class="cta cta-secondary">{{ secondaryCtaText() }}</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <h2>{{ statsTitle() }}</h2>
+      <hr class="gold-subline compact" />
+      <p>{{ statsDescription() }}</p>
+
+      <div class="stats-grid">
+        @for (stat of stats(); track stat.label) {
+          <div class="stat-item">
+            <strong>{{ stat.value }}</strong>
+            <span>{{ stat.label }}</span>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+</section>

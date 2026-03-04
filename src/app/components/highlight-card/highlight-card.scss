@@ -1,0 +1,18 @@
+.highlight-card {
+  list-style: none;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  background: var(--color-card-alt);
+  padding: 1rem;
+}
+
+.title {
+  margin: 0;
+  color: var(--color-primary-strong);
+  font-weight: 700;
+}
+
+.description {
+  margin: 0.3rem 0 0;
+  color: var(--color-foreground-muted);
+}

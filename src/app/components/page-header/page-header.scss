@@ -1,0 +1,32 @@
+.page-header {
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-background);
+  transition: background-color 0.3s ease;
+}
+
+.page-header-container {
+  display: grid;
+  gap: 0.7rem;
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.28em;
+  color: var(--color-muted);
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 3.5vw, 3.2rem);
+  color: var(--color-primary-strong);
+}
+
+.description {
+  margin: 0;
+  max-width: 880px;
+  color: var(--color-foreground-muted);
+}

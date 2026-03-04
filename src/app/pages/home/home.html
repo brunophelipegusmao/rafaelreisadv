@@ -1,0 +1,55 @@
+<app-hero-section
+  title="Rafael Reis Advogados"
+  subtitle="Advogados atuantes no município do Rio de Janeiro"
+  description="Direito Imobiliário, Direito Condominial, Direito Trabalhista, Direito do Consumidor e aluguel de shopping center para lojistas e comerciantes."
+  primaryCtaText="Conheça as áreas"
+  primaryCtaHref="/areadeatuacao"
+  secondaryCtaText="Fale conosco"
+  secondaryCtaHref="/contato"
+  statsTitle="Compromisso com atuação técnica"
+  statsDescription="Com escritório na Avenida das Américas, no Recreio dos Bandeirantes, a atuação é voltada à orientação jurídica especializada com foco em segurança, clareza e eficiência."
+  [stats]="[
+    { value: 'Imobiliário', label: 'área de destaque' },
+    { value: 'RJ', label: 'atuação local' }
+  ]"
+></app-hero-section>
+
+<section class="areas-section">
+  <app-container className="areas-wrapper">
+    <h2>Principais áreas de atuação</h2>
+    <hr class="gold-line compact" />
+    <div class="areas-grid">
+      @for (area of practiceAreas; track area.title) {
+        <app-practice-area-card [title]="area.title" [description]="area.description"></app-practice-area-card>
+      }
+    </div>
+  </app-container>
+</section>
+
+<section class="support-section">
+  <app-container className="support-wrapper">
+    <div class="support-left">
+      <h2>Como podemos apoiar você</h2>
+      <hr class="gold-subline compact" />
+      <p>
+        O Dr. Rafael Reis possui pós-graduação <i>lato sensu</i> em MBA em Direito Imobiliário e extensa vivência em
+        direito condominial, locações residenciais e comerciais, além de atuação em temas trabalhistas e consumeristas.
+      </p>
+      <ul class="highlights-list">
+        @for (item of highlights; track item.title) {
+          <app-highlight-card [title]="item.title" [description]="item.description"></app-highlight-card>
+        }
+      </ul>
+    </div>
+
+    <div class="support-right">
+      <h3>Diferenciais do escritório</h3>
+      <hr class="gold-subline compact" />
+      <ul>
+        <li>Atendimento estratégico para pessoas físicas, síndicos e empresas.</li>
+        <li>Suporte consultivo e contencioso com foco em prevenção de litígios.</li>
+        <li>Atuação dedicada às demandas imobiliárias e condominiais no Rio de Janeiro.</li>
+      </ul>
+    </div>
+  </app-container>
+</section>

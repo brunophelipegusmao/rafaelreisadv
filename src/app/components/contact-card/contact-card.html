@@ -1,0 +1,8 @@
+<div class="contact-card">
+  <p class="label">{{ label() }}</p>
+  @if (href()) {
+    <a class="value" [href]="href()">{{ value() }}</a>
+  } @else {
+    <span class="value">{{ value() }}</span>
+  }
+</div>

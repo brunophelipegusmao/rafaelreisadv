@@ -1,0 +1,52 @@
+.main-section{
+    display: flex;
+    align-items: center;   
+    
+    height: auto;
+    width: 95vw;
+    background-color: var(--bg-color) ; 
+   
+
+    padding-left: 5rem;
+    padding-right: 5rem;
+    margin-top: 2.5rem;
+
+
+    /* background-image: url(/sources/images/bg-rafaelreis.png);
+    background-size: contain;
+    background-position: right;
+    background-repeat: no-repeat;*/
+} 
+
+
+.c-figure {
+    width: 40%;
+}
+
+.rafa{
+ 
+    width: 650px;
+    height: 650px;
+}
+
+.s-section{
+    
+    height: auto;
+    width: 95vw;
+    background-color: var(--bg-color) ; 
+   
+
+    padding-left: 6.3rem;
+    padding-right: 5rem;
+    
+
+
+    /* background-image: url(/sources/images/bg-rafaelreis.png);
+    background-size: contain;
+    background-position: right;
+    background-repeat: no-repeat;*/
+} 
+
+.c-header{
+    width: 50%;
+}
